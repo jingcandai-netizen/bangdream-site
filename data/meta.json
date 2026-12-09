@@ -1,12 +1,12 @@
 {
- "version": "20261208064621",
- "cut": "2026-12-08",
- "syncedAt": "2026-12-08T06:46:21.002Z",
+ "version": "20261209045001",
+ "cut": "2026-12-09",
+ "syncedAt": "2026-12-09T04:50:01.198Z",
  "source": "https://bang-dream.com/discographies",
  "counts": {
   "bands": 15,
-  "songs": 744,
-  "albums": 350,
+  "songs": 746,
+  "albums": 351,
   "images": 12
  },
  "byYear": {
@@ -21,11 +21,11 @@
   "2024": 86,
   "2025": 88,
   "2026": 103,
-  "2027": 17
+  "2027": 19
  },
  "byKind": {
   "orig": 505,
-  "live": 25,
+  "live": 27,
   "cover": 197,
   "collab": 17
  }
