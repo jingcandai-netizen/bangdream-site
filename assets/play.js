@@ -65,6 +65,7 @@
     if (!built || force) { ensureMarkup(); renderMemes(); }
     if (force && window.JumpGame && window.JumpGame.refresh) window.JumpGame.refresh();
     if (window.MiniGames) window.MiniGames.render();
+    if (window.DuelGame) window.DuelGame.render();
   }
 
   window.addEventListener("jump-chibis-ready", () => { if (built) renderJumpChars(); });
@@ -118,6 +119,22 @@
       '<p class="jump-credit">角色抠图：抖音 @荆门交运迷 · 仅作粉丝向展示</p>' +
       '</div>' +
       '<div class="game-diff" id="game-diff"></div>' +
+      '<div class="game" id="game-duel">' +
+      '<div class="ghead"><div><h3>少女乐队 1v1 决斗</h3><p>2D 对战：移动 / 跳跃 / 攻击（J）/ 音符弹（K）/ 防御（L），先赢两回合</p></div>' +
+      '<div class="gscore"><b id="duel-wins">0 : 0</b><span>比分</span></div></div>' +
+      '<div class="duel-chars" id="duel-chars"></div>' +
+      '<div class="mini-hud"><span id="duel-round" style="font-size:13px;color:var(--tx2);font-weight:700">回合 1</span><span id="duel-msg" class="dmsg"></span></div>' +
+      '<div class="duel-hp"><i id="duel-hp1"></i><span>VS</span><i id="duel-hp2"></i></div>' +
+      '<div class="mini-wrap"><canvas id="duel-canvas" aria-label="决斗游戏区"></canvas>' +
+      '<div class="mini-overlay" id="duel-overlay"><div class="jump-tip">选好角色，开始 1v1 决斗</div><button class="btn primary" id="duel-start" type="button">开始决斗</button></div></div>' +
+      '<div class="duel-pad">' +
+      '<div class="dpad"><button class="dbtn" id="duel-left" type="button" aria-label="向左">◀</button>' +
+      '<button class="dbtn" id="duel-right" type="button" aria-label="向右">▶</button>' +
+      '<button class="dbtn" id="duel-jump" type="button" aria-label="跳">⤒</button></div>' +
+      '<div class="dacts"><button class="dbtn atk" id="duel-atk" type="button">攻击</button>' +
+      '<button class="dbtn skill" id="duel-skill" type="button">♪</button>' +
+      '<button class="dbtn guard" id="duel-guard" type="button">防御</button></div>' +
+      '</div></div>' +
       '<div class="game" id="game-rhythm">' +
       '<div class="ghead"><div><h3>节奏点点</h3><p>音符落到判定线时点对应轨道，连击越长分越高</p></div>' +
       '<div class="gscore"><b id="rhythm-best">0</b><span>最高分</span></div></div>' +
@@ -139,6 +156,7 @@
       renderJumpChars();
     }
     if (window.MiniGames) window.MiniGames.init(A);
+    if (window.DuelGame) window.DuelGame.init(A);
     else {
       const ov = document.getElementById("jump-overlay");
       if (ov) ov.innerHTML = '<div class="jump-tip">游戏脚本没加载成功，刷新页面试试</div>';

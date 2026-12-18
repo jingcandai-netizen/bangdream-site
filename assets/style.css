@@ -678,3 +678,28 @@ body.hasplayer .bgm-btn{bottom:calc(98px + env(safe-area-inset-bottom))}
 .game-diff::-webkit-scrollbar{display:none}
 .game-diff .cl{flex:none;font-size:11px;color:var(--tx3);padding-right:2px}
 .game-diff .gdiff[aria-pressed="true"]{background:var(--hdrbg);border-color:var(--hdrbg);color:#fff}
+
+/* ---------- 1v1 决斗 ---------- */
+.duel-chars{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none;align-items:center}
+.duel-chars::-webkit-scrollbar{display:none}
+.duel-chars .cl{flex:none;font-size:11px;color:var(--tx3);padding-right:2px}
+.duel-chars .dchip{flex:none;gap:5px;padding-left:5px}
+.duel-chars .dchip img{width:22px;height:22px;border-radius:50%;object-fit:cover;flex:none;background:#eee}
+.duel-chars .dchip[aria-pressed="true"]{background:var(--hdrbg);border-color:var(--hdrbg);color:#fff}
+.duel-hp{display:flex;align-items:center;gap:8px;margin:8px 0 2px;font-size:11px;font-weight:800;color:var(--tx3)}
+.duel-hp i{flex:1;height:10px;border-radius:6px;background:linear-gradient(90deg,#12a37a,#3fd0a4);transition:width .15s}
+.duel-hp i:last-child{background:linear-gradient(90deg,#ff4d7d,#ff8fa3);transform-origin:right;
+  background:linear-gradient(270deg,#ff4d7d,#ff8fa3)}
+.duel-hp span{flex:none}
+.dmsg{margin-left:auto;font-size:12px;color:#ff5f8f;opacity:0;transition:opacity .2s}
+.dmsg.on{opacity:1}
+.duel-pad{display:flex;align-items:center;gap:10px;margin-top:10px}
+.dpad,.dacts{display:flex;gap:6px;flex:1}
+.dacts{justify-content:flex-end}
+.dbtn{flex:1;min-width:44px;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card2);
+  color:var(--tx);font-size:14px;font-weight:800;touch-action:none;user-select:none;-webkit-user-select:none;
+  display:flex;align-items:center;justify-content:center;padding:0 8px}
+.dbtn:active{transform:scale(.96);background:var(--card)}
+.dbtn.atk{background:#ffeef4;border-color:#f8d3e1;color:#c92a58}
+.dbtn.skill{background:#eef0ff;border-color:#ded7ff;color:#5b4bd6}
+.dbtn.guard{background:#eaf7f2;border-color:#c9ece0;color:#126c53}
